@@ -1,0 +1,5 @@
+export {default as CollegeDetails} from './CollegeDetails'
+export {default as FileUpload} from './FileUpload'
+export {default as LogoHeader} from './LogoHeader'
+export {default as StudentDetails} from './StudentDetails'
+export {default as SubmitButton} from './SubmitButton'
